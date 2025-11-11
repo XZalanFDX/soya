@@ -1,0 +1,195 @@
+#fejlec {
+    background-color: #252B2D;
+    border-radius: 100px; 
+    display: flex;
+    padding: 5%;
+    height: auto;
+    overflow: hidden;
+}
+#logo {
+    max-height: 60px;
+    width: auto;
+}
+body {
+    background-color: #0F1416;
+}
+.gombb {
+    background-color:#86D1EA ;
+    color: #003642;
+    border-radius: 100px ;
+    padding: 10px 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    font-family: "Roboto", sans-serif;
+    width: auto;
+    height: 65px;
+    
+}
+#pfp {
+    max-width: 54px;
+    max-height: 54px;
+    
+}
+#bevezeto {
+    background-color: #252B2D;
+    font-family: "Spartan", sans-serif;
+    color: #86D1EA;
+}
+#helemb {
+    font-size: 34px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: left;
+
+}
+#leirasb {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: left;
+    line-height: 1.5;
+    font-weight: 100;
+}
+#IO2025kep {
+    max-width: 391px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+}
+.card {
+    background-color:#252B2D ;
+    border-radius: 60px ;
+    color: #86D1EA;
+    font-family: "Spartan", sans-serif;
+}
+.helem {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #86D1EA;
+}
+.leiras {
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+    line-height: 1.5;
+    color: #86D1EA;
+    font-weight: 100;
+}
+.cikkkep {
+    border-radius: 60px ;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    display: flex;
+}
+.gomb {
+    background-color:#86D1EA ;
+    color: #003642;
+    border-radius: 100px ;
+    padding: 10px 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    display: flex;
+    margin: auto;
+    cursor: pointer;
+    font-family: "Roboto", sans-serif;
+    width: auto;
+    height: 65px;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    outline: none;
+    border: none;
+    
+}
+.gomb:hover {
+    outline: none;
+    border: none;
+    
+
+}
+.gomb:active {
+    outline: none;
+    border: none;
+    
+}
+.gomb:focus {
+    outline: none;
+    border: none;
+    
+}
+.gombb:hover {
+    outline: none;
+    border: none;
+    
+
+}
+.gombb:active {
+    outline: none;
+    border: none;
+    
+}
+.gombb:focus {
+    outline: none;
+    border: none;
+    
+}
+#alsocikk {
+    background-color:#252B2D ;
+    border-radius: 60px ;
+    color: #86D1EA;
+    font-family: "Spartan", sans-serif;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#videolejatszok {
+    max-width: 100%;
+    height: auto;
+    border-radius: 35px ;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+}
+.videolejatszo {
+    background-color:#252B2D ;
+    border-radius: 60px ;
+    color: #86D1EA;
+    font-family: "Spartan", sans-serif;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+#rolunk {
+    background-color:#252B2D ;
+    color: #86D1EA;
+    font-family: "Spartan", sans-serif;
+    padding: 20px;
+    margin-top: 20px;
+}
+#jogszoveg {
+    background-color:#252B2D ;
+    color: #86D1EA;
+    font-family: "Spartan", sans-serif;
+    padding: 20px;
+    font-size: 12px;
+}
+#lableckep {
+    width: 100%;    
+    height: auto;      
+    object-fit: contain;
+}
